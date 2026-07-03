@@ -1,0 +1,233 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audiophile — Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/cart-checkout.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="header header--inner">
+    <div class="container header__inner">
+      <button class="header__menu" type="button" aria-label="Open menu" data-menu-gaxsna>
+        <img src="assets/shared/desktop/icon-hamburger.svg" alt="" width="16" height="16" />
+      </button>
+      <a href="index.html" class="header__logo" aria-label="Audiophile home">
+        <img src="assets/shared/desktop/logo.svg" alt="Audiophile" width="143" height="25" />
+      </a>
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul class="header__nav-list">
+          <li><a href="index.html" class="header__nav-link">Home</a></li>
+          <li><a href="headphones.html" class="header__nav-link">Headphones</a></li>
+          <li><a href="speakers.html" class="header__nav-link">Speakers</a></li>
+          <li><a href="earphones.html" class="header__nav-link">Earphones</a></li>
+        </ul>
+      </nav>
+      <button class="header__cart" type="button" aria-label="Open cart">
+        <img src="assets/shared/desktop/icon-cart.svg" alt="" width="23" height="20" />
+        <span class="header__cart-count" data-kalata-raodenoba>0</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobiluri-menu" data-mobiluri-menu aria-hidden="true">
+    <div class="mobiluri-menu__panel">
+      <button class="mobiluri-menu__daxurva" type="button" aria-label="Close menu" data-menu-daxurva>
+        <img src="assets/shared/desktop/icon-close.svg" alt="" width="14" height="14" />
+      </button>
+      <nav class="mobiluri-menu__nav" aria-label="Mobile navigation">
+        <ul class="mobiluri-menu__list">
+          <li><a href="index.html" class="mobiluri-menu__link">Home</a></li>
+          <li><a href="headphones.html" class="mobiluri-menu__link">Headphones</a></li>
+          <li><a href="speakers.html" class="mobiluri-menu__link">Speakers</a></li>
+          <li><a href="earphones.html" class="mobiluri-menu__link">Earphones</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="kalata-foni" data-kalata-foni></div>
+  <aside class="kalata-fanjara" data-kalata-fanjara aria-label="Shopping cart">
+    <h2 class="kalata-fanjara__satauri">Cart (<span data-kalata-raodenoba>0</span>)</h2>
+    <div class="kalata-fanjara__nivtebi" data-kalata-nivtebi></div>
+    <div class="kalata-fanjara__jami">
+      <span>Total</span>
+      <span data-kalata-jami>$ 0</span>
+    </div>
+    <a href="checkout.html" class="btn btn--primary kalata-fanjara__gadakhda btn--disabled" data-kalata-gadakhda>Checkout</a>
+  </aside>
+
+  <main class="checkout-page">
+    <div class="container">
+      <a href="index.html" class="ukana">
+        <img src="assets/shared/desktop/icon-arrow-left.svg" alt="" width="8" height="12" />
+        Go Back
+      </a>
+
+      <h1 class="checkout-page__title">Checkout</h1>
+
+      <div class="checkout-layout">
+        <form class="checkout-form" id="checkout-form" data-gadakhda-forma novalidate>
+          <section class="checkout-section" aria-labelledby="billing-heading">
+            <h2 id="billing-heading" class="checkout-section__title">Billing Details</h2>
+            <div class="checkout-fields">
+              <div class="checkout-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="checkout-field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="johndoe@gmail.com" required />
+              </div>
+              <div class="checkout-field checkout-field--full">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 202-555-0136" required />
+              </div>
+            </div>
+          </section>
+
+          <section class="checkout-section" aria-labelledby="shipping-heading">
+            <h2 id="shipping-heading" class="checkout-section__title">Shipping Info</h2>
+            <div class="checkout-fields">
+              <div class="checkout-field checkout-field--full">
+                <label for="address">Address</label>
+                <input type="text" id="address" name="address" placeholder="1137 Williams Avenue" required />
+              </div>
+              <div class="checkout-field">
+                <label for="zip">ZIP Code</label>
+                <input type="text" id="zip" name="zip" placeholder="10001" required />
+              </div>
+              <div class="checkout-field">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" placeholder="New York" required />
+              </div>
+              <div class="checkout-field checkout-field--full">
+                <label for="country">Country</label>
+                <input type="text" id="country" name="country" placeholder="United States" required />
+              </div>
+            </div>
+          </section>
+
+          <section class="checkout-section" aria-labelledby="payment-heading">
+            <h2 id="payment-heading" class="checkout-section__title">Payment Details</h2>
+            <div class="payment-options">
+              <label class="payment-option">
+                <input type="radio" name="payment" value="emoney" checked />
+                <span class="payment-option__label">e-Money</span>
+                <img class="payment-option__icon" src="assets/checkout/icon-e-money.svg" alt="" width="32" height="32" />
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="cash" />
+                <span class="payment-option__label">Cash on Delivery</span>
+                <img class="payment-option__icon" src="assets/checkout/icon-cash-on-delivery.svg" alt="" width="32" height="32" />
+              </label>
+            </div>
+            <div class="checkout-fields" data-emoney-fields style="margin-top: 24px;">
+              <div class="checkout-field">
+                <label for="emoney-number">e-Money Number</label>
+                <input type="text" id="emoney-number" name="emoney-number" placeholder="238521993" />
+              </div>
+              <div class="checkout-field">
+                <label for="emoney-pin">e-Money PIN</label>
+                <input type="text" id="emoney-pin" name="emoney-pin" placeholder="6891" />
+              </div>
+            </div>
+          </section>
+        </form>
+
+        <aside class="checkout-summary" aria-label="Order summary">
+          <h2 class="checkout-summary__title">Summary</h2>
+          <div data-gadakhda-sia></div>
+          <div class="checkout-summary__totals">
+            <div class="checkout-summary__row">
+              <span>Total</span>
+              <span data-gadakhda-kvejami>$ 0</span>
+            </div>
+            <div class="checkout-summary__row">
+              <span>Shipping</span>
+              <span>$ 50</span>
+            </div>
+            <div class="checkout-summary__row checkout-summary__row--grand">
+              <span>Grand Total</span>
+              <span data-gadakhda-jami>$ 50</span>
+            </div>
+            <p class="checkout-summary__vat">VAT included</p>
+          </div>
+          <button type="submit" class="btn btn--primary" form="checkout-form">Continue &amp; Pay</button>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div class="shekveta" data-shekveta role="dialog" aria-modal="true" aria-labelledby="order-title">
+    <div class="shekveta__dialog">
+      <img class="shekveta__icon" src="assets/shared/desktop/icon-order-confirmation.svg" alt="" width="64" height="64" />
+      <h2 id="order-title" class="shekveta__satauri">Thank you<br />for your order</h2>
+      <p class="shekveta__text">
+        You will receive an email confirmation shortly.
+      </p>
+      <div class="shekveta__jami" data-shekveta-jami></div>
+      <a href="index.html" class="btn btn--primary" data-shekveta-daxurva>Back to Home</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__accent" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer__top">
+        <a href="index.html" class="footer__logo" aria-label="Audiophile home">
+          <img src="assets/shared/desktop/logo.svg" alt="Audiophile" width="143" height="25" />
+        </a>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <ul class="footer__nav-list">
+            <li><a href="index.html" class="footer__nav-link">Home</a></li>
+            <li><a href="headphones.html" class="footer__nav-link">Headphones</a></li>
+            <li><a href="speakers.html" class="footer__nav-link">Speakers</a></li>
+            <li><a href="earphones.html" class="footer__nav-link">Earphones</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__middle">
+        <p class="footer__description">
+          Audiophile is an all in one stop to fulfill your audio needs. We're a small
+          team of music lovers and sound specialists who are devoted to helping you
+          get the most out of personal audio. Come and visit our demo facility — we're
+          open 7 days a week.
+        </p>
+        <div class="footer__newsletter">
+          <h2 class="footer__newsletter-title">Stay in the loop</h2>
+          <p class="footer__newsletter-description">
+            The latest offers and new arrivals, straight to your inbox.
+          </p>
+          <form class="footer__form" action="#" method="post">
+            <label class="visually-hidden" for="footer-email">Email address</label>
+            <input class="footer__input" type="email" id="footer-email" name="email" placeholder="Enter your email" required />
+            <button class="footer__submit" type="submit" aria-label="Subscribe to newsletter">
+              <img src="assets/shared/desktop/icon-arrow-right.svg" alt="" width="8" height="12" />
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">Copyright 2021. All Rights Reserved</p>
+        <ul class="footer__social" aria-label="Social media links">
+          <li><a href="#" class="footer__social-link" aria-label="Facebook"><img src="assets/shared/desktop/icon-facebook.svg" alt="" width="24" height="24" /></a></li>
+          <li><a href="#" class="footer__social-link" aria-label="Twitter"><img src="assets/shared/desktop/icon-twitter.svg" alt="" width="24" height="20" /></a></li>
+          <li><a href="#" class="footer__social-link" aria-label="Instagram"><img src="assets/shared/desktop/icon-instagram.svg" alt="" width="24" height="24" /></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

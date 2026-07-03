@@ -1,0 +1,227 @@
+﻿/* produktis detali */
+
+.ukana {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 56px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 25px;
+  color: var(--color-text-muted-dark);
+  transition: color 0.2s ease;
+}
+
+.ukana:hover {
+  color: var(--color-primary);
+}
+
+.ukana img {
+  width: 8px;
+  height: 12px;
+}
+
+.product-page {
+  padding-top: 79px;
+  padding-bottom: var(--section-gap);
+}
+
+.product-hero {
+  display: grid;
+  grid-template-columns: 540px 445px;
+  gap: 125px;
+  align-items: center;
+  margin-bottom: var(--section-gap);
+}
+
+.product-hero__media {
+  width: 540px;
+  height: 560px;
+  overflow: hidden;
+  background-color: var(--color-light-gray);
+  border-radius: var(--radius);
+}
+
+.product-hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-hero__info {
+  max-width: 445px;
+}
+
+.product-hero__overline {
+  margin-bottom: 16px;
+}
+
+.product-hero__title {
+  margin-bottom: 32px;
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+  line-height: var(--line-height-h2);
+  letter-spacing: var(--letter-spacing-h2);
+  text-transform: uppercase;
+}
+
+.product-hero__description {
+  margin-bottom: 32px;
+  color: var(--color-text-muted-dark);
+}
+
+.product-hero__price {
+  margin-bottom: 47px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 25px;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.product-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.kompleqti {
+  display: grid;
+  grid-template-columns: 635px 350px;
+  gap: 125px;
+  align-items: start;
+  margin-bottom: var(--section-gap);
+}
+
+.kompleqti__text {
+  color: var(--color-text-muted-dark);
+}
+
+.kompleqti__text p + p {
+  margin-top: 20px;
+}
+
+.kompleqti__box {
+  min-width: 0;
+}
+
+.kompleqti__satauri {
+  margin-bottom: 24px;
+  font-size: var(--font-size-h3);
+  font-weight: 700;
+  line-height: 33px;
+  letter-spacing: var(--letter-spacing-h3);
+  text-transform: uppercase;
+}
+
+.kompleqti__list li {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  line-height: 25px;
+}
+
+.kompleqti__list li:last-child {
+  margin-bottom: 0;
+}
+
+.kompleqti__raodenoba {
+  min-width: 32px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.kompleqti__item {
+  color: var(--color-text-muted-dark);
+}
+
+/* suratebi - mxolod desktop layout */
+.suratebis-sia {
+  display: grid;
+  grid-template-columns: 635px 445px;
+  grid-template-rows: 280px 280px;
+  gap: var(--card-gap);
+  margin-bottom: var(--section-gap);
+}
+
+.suratebis-sia__image {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+.suratebis-sia__image--1 {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.suratebis-sia__image--2 {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.suratebis-sia__image--3 {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.rekomendebuli-produqtebi {
+  margin-bottom: var(--section-gap);
+}
+
+.rekomendebuli-produqtebi__satauri {
+  margin-bottom: 56px;
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+  line-height: var(--line-height-h2);
+  letter-spacing: var(--letter-spacing-h2);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.rekomendebuli-produqtebi__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 350px);
+  gap: var(--card-gap);
+}
+
+.rekomendebuli-kardi a {
+  display: block;
+  text-align: center;
+}
+
+.rekomendebuli-kardi__image-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 350px;
+  height: 120px;
+  margin-bottom: 32px;
+  background-color: var(--color-light-gray);
+  border-radius: var(--radius);
+}
+
+.rekomendebuli-kardi__image {
+  max-width: 120px;
+  max-height: 100px;
+  object-fit: contain;
+}
+
+.rekomendebuli-kardi__satauri {
+  font-size: var(--font-size-h4);
+  font-weight: 700;
+  line-height: var(--line-height-h4);
+  letter-spacing: var(--letter-spacing-h4);
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.rekomendebuli-kardi a:hover .rekomendebuli-kardi__satauri {
+  color: var(--color-primary);
+}
+
+.product-page .about {
+  margin-top: var(--section-gap);
+}

@@ -1,0 +1,94 @@
+﻿/* kategoria gverdebi */
+
+.category-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 236px;
+  background-color: var(--color-very-dark);
+}
+
+.category-hero__title {
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+  line-height: var(--line-height-h2);
+  letter-spacing: var(--letter-spacing-h2);
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+.kategoria-sia {
+  padding-top: 160px;
+  padding-bottom: var(--section-gap);
+}
+
+.produktis-sia {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+}
+
+.produktis-bloki {
+  display: flex;
+  align-items: center;
+  gap: 125px;
+}
+
+.produktis-bloki--shebrunebuli {
+  flex-direction: row-reverse;
+}
+
+.produktis-bloki__media {
+  flex-shrink: 0;
+  width: 540px;
+  height: 560px;
+  overflow: hidden;
+  background-color: var(--color-light-gray);
+  border-radius: var(--radius);
+}
+
+.produktis-bloki__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.produktis-bloki__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  max-width: 445px;
+}
+
+.produktis-bloki__overline {
+  margin-bottom: 16px;
+}
+
+.produktis-bloki__satauri {
+  margin-bottom: 32px;
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+  line-height: var(--line-height-h2);
+  letter-spacing: 1.43px;
+  text-transform: uppercase;
+}
+
+.produktis-bloki__agwera {
+  margin-bottom: 40px;
+  color: var(--color-text-muted-dark);
+}
+
+.rekomendebuli {
+  margin-top: var(--section-gap);
+}
+
+.rekomendebuli__satauri {
+  margin-bottom: 56px;
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+  line-height: var(--line-height-h2);
+  letter-spacing: var(--letter-spacing-h2);
+  text-transform: uppercase;
+  text-align: center;
+}
